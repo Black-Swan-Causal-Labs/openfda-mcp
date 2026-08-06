@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.blackswancausallabs/openfda-mcp",
+  "title": "openFDA Regulatory Metadata",
+  "description": "Resolve FDA application numbers and product names to authoritative regulatory metadata across drugs, biologics, and medical devices (CDER, CBER, CDRH) via openFDA.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/Black-Swan-Causal-Labs/openfda-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "openfda-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
