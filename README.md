@@ -2,8 +2,8 @@
 
 # openFDA MCP
 
-An MCP server exposing FDA regulatory metadata — drugs, biologics, and medical
-devices — through the [openFDA](https://open.fda.gov/) API.
+An MCP server exposing FDA regulatory metadata (drugs, biologics, and medical
+devices) through the [openFDA](https://open.fda.gov/) API.
 
 Built by [Black Swan Causal Labs](https://blackswancausallabs.com) as the identifier-resolution
 layer for a real-world-evidence (RWE) case roster: given an FDA application
