@@ -2,6 +2,8 @@
 
 # openFDA MCP
 
+[![DOI: 10.5281/zenodo.25369284](https://zenodo.org/badge/DOI/10.5281/zenodo.25369284.svg)](https://doi.org/10.5281/zenodo.25369284)
+
 An MCP server exposing FDA regulatory metadata (drugs, biologics, and medical
 devices) through the [openFDA](https://open.fda.gov/) API.
 
