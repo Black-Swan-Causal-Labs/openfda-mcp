@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this software if you use it in your research. Also identify
+  the openFDA datasets you queried and the dates you accessed them.
+type: software
+title: "openFDA MCP: A Regulatory Metadata Resolution Server for Real-World Evidence Research"
+authors:
+  - family-names: "Diaz-Decaro"
+    given-names: "John"
+    affiliation: "Black Swan Causal Labs"
+    orcid: "https://orcid.org/0000-0001-6487-2113"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/Black-Swan-Causal-Labs/openfda-mcp"
+abstract: >-
+  The openFDA MCP server connects research tools to the FDA's openFDA API
+  through the Model Context Protocol. Its seven tools help researchers
+  match drug and biologic names to application numbers, search labels,
+  and trace device submissions to product codes and classifications.
+  The experimental label screen for real-world evidence signals is
+  unvalidated and returns candidates for human review.
+keywords:
+  - openFDA
+  - regulatory metadata
+  - real-world evidence
+  - drugs and biologics
+  - medical devices
+  - Model Context Protocol
